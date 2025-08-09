@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rainbow Tap</title>
+<style>
+  html, body {
+    height: 100%;
+    margin: 0;
+    background-color: red;
+    touch-action: manipulation;
+  }
+</style>
+</head>
+<body>
+
+<script>
+  const colors = ["red", "orange", "yellow", "green", "blue", "indigo", "violet"];
+  let index = 0;
+
+  document.body.addEventListener("click", () => {
+    index = (index + 1) % colors.length;
+    document.body.style.backgroundColor = colors[index];
+  });
+</script>
+
+</body>
+</html>
